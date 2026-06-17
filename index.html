@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aurelia Estates — Premier luxury real estate agency offering exceptional properties, investment opportunities, and bespoke advisory services for discerning clients.">
+  <meta name="keywords" content="luxury real estate, premium properties, estates, penthouses, waterfront homes, investment properties">
+  <meta name="author" content="D-GITALCODE">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aurelia Estates — Luxury Real Estate">
+  <meta property="og:description" content="Discover exceptional residences curated for those who appreciate refined architecture, prime locations, and lasting value.">
+  <meta property="og:image" content="images/hero-luxury.jpg">
+  <meta property="og:locale" content="en_US">
+
+  <title>Aurelia Estates — Luxury Real Estate Agency</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Aurelia Estates",
+    "description": "Premier luxury real estate agency specializing in exceptional residences and investment properties.",
+    "url": "https://www.aureliaestates.com",
+    "telephone": "+1-212-555-0198",
+    "email": "concierge@aureliaestates.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "745 Fifth Avenue",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "postalCode": "10151",
+      "addressCountry": "US"
+    },
+    "image": "images/hero-luxury.jpg",
+    "priceRange": "$$$$"
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="header" id="header" role="banner">
+    <div class="container header__inner">
+      <a href="#" class="header__logo" id="header-logo" aria-label="Aurelia Estates — Home">
+        <img src="images/newlogo.png" alt="D-GITALCODE" width="210" height="70" id="header-logo-img">
+        <span id="header-agency-name">Aurelia Estates</span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#properties" class="nav__link">Properties</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#categories" class="nav__link">Categories</a></li>
+          <li><a href="#agents" class="nav__link">Agents</a></li>
+          <li><a href="#gallery" class="nav__link">Gallery</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="btn btn--primary header__cta">Schedule Consultation</a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+    <a href="#properties" class="mobile-nav__link">Properties</a>
+    <a href="#about" class="mobile-nav__link">About</a>
+    <a href="#categories" class="mobile-nav__link">Categories</a>
+    <a href="#agents" class="mobile-nav__link">Agents</a>
+    <a href="#gallery" class="mobile-nav__link">Gallery</a>
+    <a href="#contact" class="mobile-nav__link">Contact</a>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero" aria-label="Hero">
+      <div class="hero__bg">
+        <img
+          src="images/hero-luxury.jpg"
+          alt="Luxury modern mansion at twilight"
+          class="hero__bg-image"
+          id="hero-image"
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+        >
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <h1 class="hero__headline reveal" id="hero-headline">Discover Your Next Extraordinary Residence</h1>
+        <p class="hero__subheadline reveal reveal--delay-1" id="hero-subheadline">
+          Exclusive properties curated for those who appreciate refined architecture, prime locations, and lasting value.
+        </p>
+        <div class="hero__actions reveal reveal--delay-2">
+          <a href="#properties" class="btn btn--primary btn--lg">Explore Properties</a>
+          <a href="#contact" class="btn btn--secondary btn--lg">Private Consultation</a>
+        </div>
+
+        <!-- Search Showcase UI -->
+        <div class="search-showcase reveal reveal--delay-3" role="search" aria-label="Property search">
+          <p class="search-showcase__title">Find Your Perfect Property</p>
+          <form class="search-showcase__grid" id="search-form" novalidate>
+            <div class="search-showcase__field">
+              <label for="search-location">Location</label>
+              <select id="search-location" name="location">
+                <option value="">All Locations</option>
+                <option value="new-york">New York</option>
+                <option value="california">California</option>
+                <option value="florida">Florida</option>
+                <option value="connecticut">Connecticut</option>
+              </select>
+            </div>
+            <div class="search-showcase__field">
+              <label for="search-type">Property Type</label>
+              <select id="search-type" name="type">
+                <option value="">All Types</option>
+                <option value="penthouse">Penthouse</option>
+                <option value="villa">Villa</option>
+                <option value="estate">Estate</option>
+                <option value="condo">Condo</option>
+              </select>
+            </div>
+            <div class="search-showcase__field">
+              <label for="search-price">Price Range</label>
+              <select id="search-price" name="price">
+                <option value="">Any Price</option>
+                <option value="1-5">$1M – $5M</option>
+                <option value="5-10">$5M – $10M</option>
+                <option value="10-20">$10M – $20M</option>
+                <option value="20+">$20M+</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn--dark search-showcase__submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section class="section" id="properties" aria-labelledby="properties-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Curated Collection</span>
+          <h2 class="section__title" id="properties-heading">Featured Properties</h2>
+          <p class="section__subtitle">Hand-selected residences representing the finest in architecture, location, and lifestyle.</p>
+        </header>
+
+        <div class="properties__filter reveal" role="group" aria-label="Filter properties">
+          <button type="button" class="properties__filter-btn properties__filter-btn--active" data-filter="all">All Properties</button>
+          <button type="button" class="properties__filter-btn" data-filter="featured">Featured</button>
+        </div>
+
+        <div class="grid grid--12 reveal-stagger" id="properties-grid" role="list">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Agency -->
+    <section class="section section--alt" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="grid grid--12">
+          <div class="col-span-5 about__image-wrap reveal">
+            <img
+              src="images/about-agency.jpg"
+              alt="Aurelia Estates luxury office interior"
+              class="about__image"
+              id="about-image"
+              loading="lazy"
+              width="800"
+              height="600"
+            >
+          </div>
+          <div class="col-span-7 about__content reveal reveal--delay-1">
+            <span class="section__eyebrow">Our Story</span>
+            <h2 class="section__title" id="about-heading">About the Agency</h2>
+            <p id="about-description">
+              Aurelia Estates is a premier luxury real estate agency specializing in exceptional residences, investment properties, and bespoke advisory services for discerning clients worldwide.
+            </p>
+            <p>
+              Founded on the principles of discretion, expertise, and unwavering dedication, we have guided clients through landmark transactions across global markets for over eighteen years.
+            </p>
+            <div class="about__stats-inline">
+              <div class="about__stat-item">
+                <strong>2008</strong>
+                <span>Established</span>
+              </div>
+              <div class="about__stat-item">
+                <strong>2,500+</strong>
+                <span>Properties Sold</span>
+              </div>
+              <div class="about__stat-item">
+                <strong>45</strong>
+                <span>Global Markets</span>
+              </div>
+              <div class="about__stat-item">
+                <strong>98%</strong>
+                <span>Client Satisfaction</span>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn--dark" style="margin-top: var(--space-6);">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Property Categories -->
+    <section class="section" id="categories" aria-labelledby="categories-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Browse by Style</span>
+          <h2 class="section__title" id="categories-heading">Property Categories</h2>
+          <p class="section__subtitle">Explore our portfolio organized by property type and lifestyle preference.</p>
+        </header>
+
+        <div class="grid grid--12 reveal-stagger" id="categories-grid" role="list">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Luxury Property Showcase -->
+    <section class="section section--alt" id="showcase" aria-labelledby="showcase-heading">
+      <div class="container">
+        <div class="showcase reveal" id="showcase-container">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Statistics -->
+    <section class="section stats" id="statistics" aria-labelledby="stats-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow" style="color: var(--color-secondary);">Our Track Record</span>
+          <h2 class="section__title" id="stats-heading" style="color: var(--color-background);">Trusted by Discerning Clients</h2>
+        </header>
+
+        <div class="stats__grid reveal-stagger" id="stats-grid" role="list">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet The Agents -->
+    <section class="section" id="agents" aria-labelledby="agents-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Expert Guidance</span>
+          <h2 class="section__title" id="agents-heading">Meet The Agents</h2>
+          <p class="section__subtitle">Our team brings decades of experience in luxury markets worldwide.</p>
+        </header>
+
+        <div class="grid grid--12 reveal-stagger" id="agents-grid" role="list">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="section section--alt" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Client Voices</span>
+          <h2 class="section__title" id="testimonials-heading">Client Testimonials</h2>
+          <p class="section__subtitle">What our clients say about their experience with us.</p>
+        </header>
+
+        <div class="reveal" id="testimonials-container" aria-live="polite">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Property Gallery -->
+    <section class="section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Visual Portfolio</span>
+          <h2 class="section__title" id="gallery-heading">Property Gallery</h2>
+          <p class="section__subtitle">A glimpse into the extraordinary spaces we represent.</p>
+        </header>
+
+        <div class="gallery__grid reveal-stagger" id="gallery-grid" role="list">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Investment Opportunities -->
+    <section class="section section--alt" id="investments" aria-labelledby="investments-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Strategic Growth</span>
+          <h2 class="section__title" id="investments-heading">Investment Opportunities</h2>
+          <p class="section__subtitle">Premium developments offering strong returns and long-term value appreciation.</p>
+        </header>
+
+        <div class="grid grid--12" id="investments-grid">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Get in Touch</span>
+          <h2 class="section__title" id="contact-heading">Contact Us</h2>
+          <p class="section__subtitle">Begin your journey toward an extraordinary property. Our team is ready to assist.</p>
+        </header>
+
+        <div class="contact__grid reveal">
+          <div class="contact__info" id="contact-info">
+            <div class="contact__item">
+              <div class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <p class="contact__item-title">Office</p>
+                <p class="contact__item-text" id="contact-address">745 Fifth Avenue, New York, NY 10151</p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <div class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <p class="contact__item-title">Phone</p>
+                <p class="contact__item-text"><a href="tel:+12125550198" id="contact-phone">+1 (212) 555-0198</a></p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <div class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <p class="contact__item-title">Email</p>
+                <p class="contact__item-text"><a href="mailto:concierge@aureliaestates.com" id="contact-email">concierge@aureliaestates.com</a></p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <div class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <p class="contact__item-title">Hours</p>
+                <p class="contact__item-text" id="contact-hours">Mon–Fri 9:00 AM – 6:00 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__form-wrap">
+            <form id="contact-form" novalidate aria-label="Contact form">
+              <div id="form-success" class="form-success" hidden role="status">
+                Thank you for your inquiry. Our team will contact you within 24 hours.
+              </div>
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Full Name</label>
+                <input type="text" id="contact-name" name="name" class="form-input" required autocomplete="name" aria-required="true">
+                <span class="form-error" id="error-name" hidden>Please enter your name.</span>
+              </div>
+              <div class="form-group">
+                <label for="contact-email-input" class="form-label">Email Address</label>
+                <input type="email" id="contact-email-input" name="email" class="form-input" required autocomplete="email" aria-required="true">
+                <span class="form-error" id="error-email" hidden>Please enter a valid email address.</span>
+              </div>
+              <div class="form-group">
+                <label for="contact-phone-input" class="form-label">Phone Number</label>
+                <input type="tel" id="contact-phone-input" name="phone" class="form-input" autocomplete="tel">
+              </div>
+              <div class="form-group">
+                <label for="contact-interest" class="form-label">Interest</label>
+                <select id="contact-interest" name="interest" class="form-select">
+                  <option value="buying">Buying a Property</option>
+                  <option value="selling">Selling a Property</option>
+                  <option value="investment">Investment Inquiry</option>
+                  <option value="consultation">Private Consultation</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea id="contact-message" name="message" class="form-textarea" required aria-required="true"></textarea>
+                <span class="form-error" id="error-message" hidden>Please enter a message.</span>
+              </div>
+              <button type="submit" class="btn btn--dark btn--lg" style="width: 100%;">Send Inquiry</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand" id="footer-brand">Aurelia Estates</p>
+          <p class="footer__desc" id="footer-desc">
+            Curating exceptional properties for discerning clients worldwide. Trust, luxury, and lasting value.
+          </p>
+          <div class="footer__social" id="footer-social">
+            <!-- Rendered by JavaScript -->
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__heading">Navigation</h3>
+          <ul class="footer__links">
+            <li><a href="#properties" class="footer__link">Properties</a></li>
+            <li><a href="#about" class="footer__link">About</a></li>
+            <li><a href="#categories" class="footer__link">Categories</a></li>
+            <li><a href="#agents" class="footer__link">Agents</a></li>
+            <li><a href="#gallery" class="footer__link">Gallery</a></li>
+            <li><a href="#contact" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Categories</h3>
+          <ul class="footer__links">
+            <li><a href="#categories" class="footer__link">Penthouses</a></li>
+            <li><a href="#categories" class="footer__link">Private Estates</a></li>
+            <li><a href="#categories" class="footer__link">Waterfront</a></li>
+            <li><a href="#categories" class="footer__link">Luxury Condos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Contact</h3>
+          <ul class="footer__links" id="footer-contact">
+            <!-- Rendered by JavaScript -->
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>Copyright &copy; 2026 D-GITALCODE. All rights reserved.</p>
+        <p>Template by <strong>D-GITALCODE</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image gallery" hidden>
+    <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Close gallery">&times;</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Previous image">&lsaquo;</button>
+    <img src="" alt="" class="lightbox__image" id="lightbox-image">
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Next image">&rsaquo;</button>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
