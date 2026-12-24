@@ -2,6 +2,8 @@
 
 A website for an estate agency in English, French and Arabic. Every home has a floor plan, and all plans share one scale, so visitors can compare sizes before they ask for a visit. Plain HTML, CSS and JavaScript: no framework, no packages, nothing to install on the server.
 
+**[See the live demo](https://dgitalcode-real-estate.netlify.app/)**, also in [French](https://dgitalcode-real-estate.netlify.app/fr/) and [Arabic](https://dgitalcode-real-estate.netlify.app/ar/).
+
 ![The first screen: a photo of a house beside its floor plan](docs/home.webp)
 
 | All homes, from every page | A home | Arabic, right to left |
