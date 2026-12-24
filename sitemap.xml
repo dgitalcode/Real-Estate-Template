@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://example.com/</loc></url>
+<url><loc>https://example.com/homes/sea/</loc></url>
+<url><loc>https://example.com/homes/city/</loc></url>
+<url><loc>https://example.com/homes/stone/</loc></url>
+<url><loc>https://example.com/homes/hillside/</loc></url>
+<url><loc>https://example.com/homes/balcony/</loc></url>
+<url><loc>https://example.com/homes/dock/</loc></url>
+<url><loc>https://example.com/fr/</loc></url>
+<url><loc>https://example.com/fr/homes/sea/</loc></url>
+<url><loc>https://example.com/fr/homes/city/</loc></url>
+<url><loc>https://example.com/fr/homes/stone/</loc></url>
+<url><loc>https://example.com/fr/homes/hillside/</loc></url>
+<url><loc>https://example.com/fr/homes/balcony/</loc></url>
+<url><loc>https://example.com/fr/homes/dock/</loc></url>
+<url><loc>https://example.com/ar/</loc></url>
+<url><loc>https://example.com/ar/homes/sea/</loc></url>
+<url><loc>https://example.com/ar/homes/city/</loc></url>
+<url><loc>https://example.com/ar/homes/stone/</loc></url>
+<url><loc>https://example.com/ar/homes/hillside/</loc></url>
+<url><loc>https://example.com/ar/homes/balcony/</loc></url>
+<url><loc>https://example.com/ar/homes/dock/</loc></url>
+</urlset>

@@ -1,0 +1,14 @@
+{
+  "name": "Aurelia Estates",
+  "url": "https://example.com",
+  "demo": true,
+  "phone": "+33 1 99 00 56 78",
+  "email": "hello@example.com",
+  "address": { "street": "8 rue du Compas", "postalCode": "75000", "city": "Paris", "country": "FR" },
+  "whatsapp": "",
+  "formEndpoint": "",
+  "firstScreen": "hillside",
+  "currency": "EUR",
+  "closedDays": ["sun"],
+  "loan": { "downPayment": 20, "years": 20, "rate": 3.5 }
+}

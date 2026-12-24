@@ -1,0 +1,201 @@
+{
+  "code": "en",
+  "dir": "ltr",
+  "label": "English",
+  "locale": "en-IE",
+  "title": "Aurelia Estates, homes drawn to scale",
+  "description": "Homes for sale and to rent, each with its floor plan. Every plan is drawn to the same scale, so you can compare sizes before you visit.",
+  "skip": "Skip to the content",
+  "menuButton": "Menu",
+  "close": "Close",
+  "languages": "Languages",
+  "nav": {
+    "homes": "Homes",
+    "sell": "Sell",
+    "visit": "Visit"
+  },
+  "hero": {
+    "title": "Homes, drawn to scale",
+    "text": "A photo shows the light. A plan shows if your table fits. Every home here has both.",
+    "action": "See the homes"
+  },
+  "homes": {
+    "title": "Six homes, one scale",
+    "kind": "Looking to",
+    "all": "Buy or rent",
+    "sale": "Buy",
+    "rent": "Rent",
+    "bedrooms": "Bedrooms",
+    "any": "Any",
+    "atLeast": "{n} or more",
+    "yours": "Size of your home now",
+    "none": "No home matches. Try fewer bedrooms.",
+    "reset": "Show all homes",
+    "see": "See {name}",
+    "scale": "metres",
+    "yourHome": "Your home",
+    "ratio": "{x} times your home"
+  },
+  "count": {
+    "homes": {
+      "one": "{n} home",
+      "other": "{n} homes"
+    },
+    "bedrooms": {
+      "one": "{n} bedroom",
+      "other": "{n} bedrooms"
+    },
+    "bathrooms": {
+      "one": "{n} bathroom",
+      "other": "{n} bathrooms"
+    },
+    "levels": {
+      "one": "One level",
+      "other": "{n} levels"
+    }
+  },
+  "home": {
+    "back": "All homes",
+    "month": "{price} a month",
+    "area": "Living area",
+    "terrace": "Outside",
+    "bathrooms": "Bathrooms",
+    "built": "Built",
+    "energy": "Energy class",
+    "plan": "The plan",
+    "planText": "Numbers match the list. The bed is 1.6 by 2 metres.",
+    "level": "Level {n}",
+    "room": "Room",
+    "size": "Size",
+    "photos": "Photos",
+    "enlarge": "Enlarge the photo",
+    "forSale": "For sale",
+    "toRent": "To rent",
+    "next": "Next home"
+  },
+  "rooms": {
+    "hall": "Hall",
+    "landing": "Landing",
+    "corridor": "Corridor",
+    "living": "Living room",
+    "dining": "Dining room",
+    "kitchen": "Kitchen",
+    "bedroom": "Bedroom",
+    "bathroom": "Bathroom",
+    "office": "Office",
+    "laundry": "Laundry",
+    "store": "Store room",
+    "terrace": "Terrace"
+  },
+  "loan": {
+    "title": "Monthly payment",
+    "down": "Down payment",
+    "years": "Length of the loan",
+    "yearsValue": "{n} years",
+    "rate": "Interest rate",
+    "result": "{amount} a month",
+    "note": "An estimate with an example rate. Your bank sets the real one, and buying costs and insurance come on top."
+  },
+  "sell": {
+    "title": "Selling? We start with a tape measure",
+    "steps": [
+      {
+        "title": "We measure",
+        "text": "Every room, in one morning. You keep the plan, whatever you decide."
+      },
+      {
+        "title": "We draw and photograph",
+        "text": "The same light, the same scale and the same page as the homes above."
+      },
+      {
+        "title": "We bring people who read it",
+        "text": "They already know the sofa fits, so visits are fewer and more serious."
+      }
+    ],
+    "action": "Call {phone}"
+  },
+  "visit": {
+    "title": "Visit a home",
+    "titleHome": "Visit this home",
+    "text": "Choose a day. We reply by phone or message to agree on the time.",
+    "home": "Home",
+    "date": "Day",
+    "part": "Time of day",
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "name": "Name",
+    "phone": "Phone",
+    "note": "Questions (optional)",
+    "send": "Ask for a visit",
+    "sendWhatsapp": "Continue in WhatsApp",
+    "sending": "Sending…",
+    "ok": "We have your request. We will call or write to agree on the time.",
+    "fail": "The request was not sent. Please call us on {phone}.",
+    "demo": "This is a demo page, so nothing was sent. Your site can send this request to WhatsApp or to a form service.",
+    "required": "Please fill in: {field}",
+    "badPhone": "This phone number looks too short.",
+    "closed": "We are closed that day. Please choose another.",
+    "past": "Please choose a day from tomorrow on.",
+    "whatsapp": "Hello {agency}, I would like to visit “{home}” on {date}, {part}. Name: {name}. Phone: {phone}."
+  },
+  "footer": {
+    "credit": "Template by D-GITALCODE",
+    "demo": "Aurelia Estates is an invented agency. The homes, prices and pictures are examples."
+  },
+  "list": {
+    "hillside": {
+      "name": "Hillside house",
+      "place": "Monteverre",
+      "text": "Two levels under a wide roof. The living room runs the full depth of the house and opens on the pool.",
+      "photos": [
+        "Modern hillside house lit from inside at dusk",
+        "Living room with a double-height ceiling and two sofas"
+      ]
+    },
+    "sea": {
+      "name": "Villa above the sea",
+      "place": "Cap Serin",
+      "text": "Everything on one level. Three bedrooms on one side, the kitchen and living room on the other, and the terrace in front.",
+      "photos": [
+        "Stone villa and infinity pool facing the sea at sunset",
+        "Bedroom with a large window over green hills and the sea"
+      ]
+    },
+    "city": {
+      "name": "Top-floor apartment",
+      "place": "Valmora",
+      "text": "The terrace is as wide as the apartment. Behind it, one long living room and two quiet bedrooms.",
+      "photos": [
+        "Terrace with sofas and a fire pit above the city at night",
+        "Living room with tall windows and a view of the city",
+        "Marble bathroom with a free-standing bath"
+      ]
+    },
+    "stone": {
+      "name": "Stone house",
+      "place": "Aubrelle",
+      "text": "Four bedrooms around a central staircase, and a kitchen large enough for everyone. The walls date from 1908.",
+      "photos": [
+        "Stone house behind iron gates at the end of a paved drive",
+        "Curved marble staircase under a chandelier",
+        "Kitchen with a long marble island and brass lamps"
+      ]
+    },
+    "balcony": {
+      "name": "Flat with a balcony",
+      "place": "Valmora",
+      "text": "One bedroom, a separate kitchen, and a balcony that runs the whole width of the flat.",
+      "photos": [
+        "Flats with wide balconies lit in the evening"
+      ]
+    },
+    "dock": {
+      "name": "House with a dock",
+      "place": "Port Alys",
+      "text": "A long, low house by the water. The guest room has its own bathroom, away from the others.",
+      "photos": [
+        "Waterside house with palm trees, a dock and a boat at sunset"
+      ]
+    }
+  }
+}

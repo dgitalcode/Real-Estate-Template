@@ -1,0 +1,201 @@
+{
+  "code": "fr",
+  "dir": "ltr",
+  "label": "Français",
+  "locale": "fr-FR",
+  "title": "Aurelia Estates, des logements à l’échelle",
+  "description": "Maisons et appartements à vendre et à louer, chacun avec son plan. Tous les plans sont à la même échelle pour comparer avant de visiter.",
+  "skip": "Aller au contenu",
+  "menuButton": "Menu",
+  "close": "Fermer",
+  "languages": "Langues",
+  "nav": {
+    "homes": "Biens",
+    "sell": "Vendre",
+    "visit": "Visiter"
+  },
+  "hero": {
+    "title": "Chaque maison à l’échelle",
+    "text": "La photo montre la lumière. Le plan dit si votre table passe. Ici, chaque bien a les deux.",
+    "action": "Voir les biens"
+  },
+  "homes": {
+    "title": "Six biens, une seule échelle",
+    "kind": "Vous cherchez à",
+    "all": "Acheter ou louer",
+    "sale": "Acheter",
+    "rent": "Louer",
+    "bedrooms": "Chambres",
+    "any": "Peu importe",
+    "atLeast": "{n} ou plus",
+    "yours": "Surface de votre logement actuel",
+    "none": "Aucun bien ne correspond. Essayez avec moins de chambres.",
+    "reset": "Voir tous les biens",
+    "see": "Voir : {name}",
+    "scale": "mètres",
+    "yourHome": "Chez vous",
+    "ratio": "{x} fois votre logement"
+  },
+  "count": {
+    "homes": {
+      "one": "{n} bien",
+      "other": "{n} biens"
+    },
+    "bedrooms": {
+      "one": "{n} chambre",
+      "other": "{n} chambres"
+    },
+    "bathrooms": {
+      "one": "{n} salle de bains",
+      "other": "{n} salles de bains"
+    },
+    "levels": {
+      "one": "Un niveau",
+      "other": "{n} niveaux"
+    }
+  },
+  "home": {
+    "back": "Tous les biens",
+    "month": "{price} par mois",
+    "area": "Surface habitable",
+    "terrace": "Extérieur",
+    "bathrooms": "Salles de bains",
+    "built": "Construction",
+    "energy": "Classe énergie",
+    "plan": "Le plan",
+    "planText": "Les numéros renvoient à la liste. Le lit mesure 1,6 m sur 2 m.",
+    "level": "Niveau {n}",
+    "room": "Pièce",
+    "size": "Surface",
+    "photos": "Photos",
+    "enlarge": "Agrandir la photo",
+    "forSale": "À vendre",
+    "toRent": "À louer",
+    "next": "Bien suivant"
+  },
+  "rooms": {
+    "hall": "Entrée",
+    "landing": "Palier",
+    "corridor": "Couloir",
+    "living": "Séjour",
+    "dining": "Salle à manger",
+    "kitchen": "Cuisine",
+    "bedroom": "Chambre",
+    "bathroom": "Salle de bains",
+    "office": "Bureau",
+    "laundry": "Buanderie",
+    "store": "Rangement",
+    "terrace": "Terrasse"
+  },
+  "loan": {
+    "title": "Mensualité",
+    "down": "Apport",
+    "years": "Durée du prêt",
+    "yearsValue": "{n} ans",
+    "rate": "Taux d’intérêt",
+    "result": "{amount} par mois",
+    "note": "Une estimation, avec un taux donné en exemple. Votre banque fixe le vrai taux ; les frais d’achat et l’assurance s’ajoutent."
+  },
+  "sell": {
+    "title": "Vous vendez ? On commence par mesurer",
+    "steps": [
+      {
+        "title": "Nous mesurons",
+        "text": "Toutes les pièces, en une matinée. Le plan est à vous, quelle que soit votre décision."
+      },
+      {
+        "title": "Nous dessinons et photographions",
+        "text": "La même lumière, la même échelle et la même page que les biens ci-dessus."
+      },
+      {
+        "title": "Nous amenons des visiteurs qui l’ont lu",
+        "text": "Ils savent déjà que leur canapé passe : moins de visites, mais plus sérieuses."
+      }
+    ],
+    "action": "Appeler le {phone}"
+  },
+  "visit": {
+    "title": "Visiter un bien",
+    "titleHome": "Visiter ce bien",
+    "text": "Choisissez un jour. Nous répondons par téléphone ou message pour fixer l’heure.",
+    "home": "Bien",
+    "date": "Jour",
+    "part": "Moment",
+    "morning": "Matin",
+    "afternoon": "Après-midi",
+    "name": "Nom",
+    "phone": "Téléphone",
+    "note": "Questions (facultatif)",
+    "send": "Demander une visite",
+    "sendWhatsapp": "Continuer sur WhatsApp",
+    "sending": "Envoi…",
+    "ok": "Votre demande est bien reçue. Nous vous contactons pour fixer l’heure.",
+    "fail": "La demande n’est pas partie. Appelez-nous au {phone}.",
+    "demo": "Page de démonstration : rien n’a été envoyé. Votre site peut envoyer cette demande vers WhatsApp ou un service de formulaire.",
+    "required": "À remplir : {field}",
+    "badPhone": "Ce numéro semble trop court.",
+    "closed": "Nous sommes fermés ce jour-là. Choisissez-en un autre.",
+    "past": "Choisissez un jour à partir de demain.",
+    "whatsapp": "Bonjour {agency}, je souhaite visiter « {home} » le {date}, {part}. Nom : {name}. Téléphone : {phone}."
+  },
+  "footer": {
+    "credit": "Modèle de site par D-GITALCODE",
+    "demo": "Aurelia Estates est une agence inventée. Les biens, les prix et les images sont des exemples."
+  },
+  "list": {
+    "hillside": {
+      "name": "Maison à flanc de colline",
+      "place": "Monteverre",
+      "text": "Deux niveaux sous un large toit. Le séjour occupe toute la profondeur de la maison et s’ouvre sur la piscine.",
+      "photos": [
+        "Maison moderne à flanc de colline, éclairée au crépuscule",
+        "Séjour à double hauteur avec deux canapés"
+      ]
+    },
+    "sea": {
+      "name": "Villa au-dessus de la mer",
+      "place": "Cap Serin",
+      "text": "Tout est de plain-pied. Trois chambres d’un côté, cuisine et séjour de l’autre, et la terrasse devant.",
+      "photos": [
+        "Villa en pierre et piscine à débordement face à la mer",
+        "Chambre avec une grande fenêtre sur les collines et la mer"
+      ]
+    },
+    "city": {
+      "name": "Appartement au dernier étage",
+      "place": "Valmora",
+      "text": "La terrasse est aussi large que l’appartement. Derrière, un long séjour et deux chambres au calme.",
+      "photos": [
+        "Terrasse avec canapés et foyer au-dessus de la ville, la nuit",
+        "Séjour aux grandes fenêtres avec vue sur la ville",
+        "Salle de bains en marbre avec baignoire îlot"
+      ]
+    },
+    "stone": {
+      "name": "Maison en pierre",
+      "place": "Aubrelle",
+      "text": "Quatre chambres autour d’un escalier central et une cuisine assez grande pour tous. Les murs datent de 1908.",
+      "photos": [
+        "Maison en pierre derrière un portail en fer",
+        "Escalier courbe en marbre sous un lustre",
+        "Cuisine avec un long îlot en marbre et des lampes en laiton"
+      ]
+    },
+    "balcony": {
+      "name": "Appartement avec balcon",
+      "place": "Valmora",
+      "text": "Une chambre, une cuisine séparée et un balcon sur toute la largeur.",
+      "photos": [
+        "Appartements aux larges balcons éclairés le soir"
+      ]
+    },
+    "dock": {
+      "name": "Maison avec ponton",
+      "place": "Port Alys",
+      "text": "Une maison longue et basse au bord de l’eau. La chambre d’amis a sa propre salle de bains, à l’écart.",
+      "photos": [
+        "Maison au bord de l’eau avec palmiers, ponton et bateau"
+      ]
+    }
+  }
+}

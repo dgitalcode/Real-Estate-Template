@@ -1,12 +1,9 @@
 {
   "name": "real-estate-template",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "Aurelia Estates — Premium luxury real estate website template by D-GITALCODE",
-  "scripts": {
-    "screenshots": "node scripts/capture-screenshots.mjs"
-  },
-  "devDependencies": {
-    "playwright": "^1.58.2"
-  }
+  "type": "module",
+  "description": "Real estate website in English, French and Arabic, with floor plans drawn to scale and no dependencies",
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": { "build": "node tools/build.mjs", "test": "node --test" }
 }

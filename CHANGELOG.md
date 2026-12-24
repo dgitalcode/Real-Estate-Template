@@ -9,6 +9,26 @@ Copyright © 2026 D-GITALCODE
 
 ---
 
+## [2.0.0] - Unreleased
+
+### Changed
+- New design built on floor plans, all drawn to one scale
+- One source for homes, texts and contact details in `content/`, written to plain pages by `tools/build.mjs`
+- Pictures as WebP in three sizes, fonts served from the site
+
+### Added
+- A page for each home, with its plan, list of rooms, payment estimate and printed sheet
+- Plans drawn from a list of rooms in metres; living area and room counts come from the same list
+- Comparison with the size of the visitor's own home
+- French and Arabic pages, with a right-to-left layout for Arabic
+- Visit requests through WhatsApp or a form service
+- Tests
+
+### Removed
+- Invented sales figures, client reviews and projected returns
+- Portraits of invented agents
+- The success message of a form that sent nothing
+
 ## [1.0.0] - 2026-06-17
 
 ### Added
