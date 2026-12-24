@@ -50,12 +50,14 @@
 
   <section id="homes" class="homes">
     <h2>Six homes, one scale</h2>
-    <form id="filter" class="filter" hidden>
+    <div class="tools" hidden>
+    <form id="filter" class="filter">
       <div><label for="kind">Looking to</label><select id="kind" name="kind"><option value="">Buy or rent</option><option value="sale">Buy</option><option value="rent">Rent</option></select></div>
       <div><label for="bedrooms">Bedrooms</label><select id="bedrooms" name="bedrooms"><option value="">Any</option><option value="2">2 or more</option><option value="3">3 or more</option><option value="4">4 or more</option></select></div>
-      <div class="yours-field"><label for="yours">Size of your home now <output for="yours"></output></label><input type="range" id="yours" name="yours" min="20" max="300" step="5" value="80"></div>
       <p class="found" role="status"></p>
     </form>
+    <div class="yours-field"><label for="yours">Size of your home now <output for="yours"></output></label><input type="range" id="yours" form="filter" name="yours" min="20" max="300" step="5" value="80"></div>
+    </div>
     <ul>
       <li class="home" data-kind="sale" data-bedrooms="3" data-area="187">
         <a class="home-photo" href="homes/sea/" tabindex="-1" aria-hidden="true"><img src="images/sea-1024.webp" srcset="images/sea-640.webp 640w, images/sea-1024.webp 1024w, images/sea-1536.webp 1536w" sizes="(min-width: 62rem) 40vw, 100vw" width="1536" height="1024" alt="" decoding="async" loading="lazy"></a>

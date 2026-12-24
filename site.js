@@ -42,7 +42,7 @@ if (filter) {
       for (const side of ['width', 'height']) square.setAttribute(side, Math.sqrt(size).toFixed(2));
       $('.ratio', home).textContent = fill(data.ratio, { x: number(home.dataset.area / size, { maximumFractionDigits: 1 }) });
     }
-    $('output', filter).textContent = `${number(size)}\u00a0${unit}`;
+    $('.yours-field output').textContent = `${number(size)}\u00a0${unit}`;
     $('.found', filter).textContent = fill(data.count[plural.select(found)] ?? data.count.other, { n: found });
     $('.none').hidden = found > 0;
   }
@@ -51,11 +51,12 @@ if (filter) {
     for (const field of [kind, bedrooms, yours]) if (field.value && field.value !== field.defaultValue) search.set(field.name, field.value);
     history.replaceState(null, '', `${location.pathname}${search.size ? `?${search}` : ''}${location.hash}`);
   }
-  filter.addEventListener('input', show);
-  filter.addEventListener('change', remember);
+  const tools = $('.tools');
+  tools.addEventListener('input', show);
+  tools.addEventListener('change', remember);
   filter.addEventListener('submit', (event) => event.preventDefault());
   $('.none button').addEventListener('click', () => { kind.value = ''; bedrooms.value = ''; show(); remember(); kind.focus(); });
-  filter.hidden = false;
+  tools.hidden = false;
   show();
 }
 

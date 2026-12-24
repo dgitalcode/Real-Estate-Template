@@ -50,12 +50,14 @@
 
   <section id="homes" class="homes">
     <h2>Six biens, une seule échelle</h2>
-    <form id="filter" class="filter" hidden>
+    <div class="tools" hidden>
+    <form id="filter" class="filter">
       <div><label for="kind">Vous cherchez à</label><select id="kind" name="kind"><option value="">Acheter ou louer</option><option value="sale">Acheter</option><option value="rent">Louer</option></select></div>
       <div><label for="bedrooms">Chambres</label><select id="bedrooms" name="bedrooms"><option value="">Peu importe</option><option value="2">2 ou plus</option><option value="3">3 ou plus</option><option value="4">4 ou plus</option></select></div>
-      <div class="yours-field"><label for="yours">Surface de votre logement actuel <output for="yours"></output></label><input type="range" id="yours" name="yours" min="20" max="300" step="5" value="80"></div>
       <p class="found" role="status"></p>
     </form>
+    <div class="yours-field"><label for="yours">Surface de votre logement actuel <output for="yours"></output></label><input type="range" id="yours" form="filter" name="yours" min="20" max="300" step="5" value="80"></div>
+    </div>
     <ul>
       <li class="home" data-kind="sale" data-bedrooms="3" data-area="187">
         <a class="home-photo" href="homes/sea/" tabindex="-1" aria-hidden="true"><img src="../images/sea-1024.webp" srcset="../images/sea-640.webp 640w, ../images/sea-1024.webp 1024w, ../images/sea-1536.webp 1536w" sizes="(min-width: 62rem) 40vw, 100vw" width="1536" height="1024" alt="" decoding="async" loading="lazy"></a>

@@ -177,12 +177,14 @@ export function indexPage(agency, homes, languages, code) {
 
   <section id="homes" class="homes">
     <h2>${esc(t.homes.title)}</h2>
-    <form id="filter" class="filter" hidden>
+    <div class="tools" hidden>
+    <form id="filter" class="filter">
       <div><label for="kind">${esc(t.homes.kind)}</label><select id="kind" name="kind"><option value="">${esc(t.homes.all)}</option><option value="sale">${esc(t.homes.sale)}</option><option value="rent">${esc(t.homes.rent)}</option></select></div>
       <div><label for="bedrooms">${esc(t.homes.bedrooms)}</label><select id="bedrooms" name="bedrooms"><option value="">${esc(t.homes.any)}</option>${[2, 3, 4].map((n) => `<option value="${n}">${esc(fill(t.homes.atLeast, { n }))}</option>`).join('')}</select></div>
-      <div class="yours-field"><label for="yours">${esc(t.homes.yours)} <output for="yours"></output></label><input type="range" id="yours" name="yours" min="20" max="300" step="5" value="80"></div>
       <p class="found" role="status"></p>
     </form>
+    <div class="yours-field"><label for="yours">${esc(t.homes.yours)} <output for="yours"></output></label><input type="range" id="yours" form="filter" name="yours" min="20" max="300" step="5" value="80"></div>
+    </div>
     <ul>${homes.map(row(base)).join('')}
     </ul>
     <p class="none" hidden>${esc(t.homes.none)} <button type="button" class="link">${esc(t.homes.reset)}</button></p>

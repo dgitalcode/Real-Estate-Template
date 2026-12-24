@@ -96,13 +96,14 @@ dialog::backdrop { background: rgb(8 26 23 / .9); }
 /* List */
 .homes { padding: var(--gap) 0 0; }
 .homes h2 { padding-inline: var(--side); }
-.filter { position: sticky; top: 0; z-index: 3; display: flex; flex-wrap: wrap; align-items: end; gap: .75rem 2rem; margin-top: 2rem; padding: 1rem var(--side); background: var(--paper); border-block: 1px solid var(--line); }
-.filter label { display: block; font-size: .9375rem; font-weight: 600; }
+.tools { position: sticky; top: 0; z-index: 3; display: flex; align-items: end; gap: 2rem; margin-top: 2rem; padding: 1rem var(--side); background: var(--paper); border-block: 1px solid var(--line); }
+.filter { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem 2rem; }
+:is(.filter, .yours-field) label { display: block; font-size: .9375rem; font-weight: 600; }
 .filter select { min-height: 2.75rem; padding: .35rem .6rem; border: 1.5px solid var(--soft); background: var(--sheet); }
-.yours-field { flex: 1 1 16rem; max-width: 30rem; }
+.yours-field { flex: 1 1 16rem; max-width: 34rem; margin-inline-start: auto; }
 input[type=range] { display: block; width: 100%; height: 2.75rem; margin: 0; accent-color: var(--mark-text); }
 output { color: var(--mark-text); white-space: nowrap; }
-.found { min-height: 2.75rem; display: flex; align-items: center; font-weight: 600; margin-inline-start: auto; }
+.found { min-height: 2.75rem; display: flex; align-items: center; font-weight: 600; }
 .home { display: grid; grid-template-columns: 5fr 3fr 6fr; gap: 0 clamp(1.5rem, 3vw, 3.5rem); padding: clamp(1.5rem, 3vw, 2.75rem) var(--side); border-bottom: 1px solid var(--line); }
 .home-photo { overflow: hidden; }
 .home-photo img { width: 100%; height: 100%; aspect-ratio: 3 / 2; object-fit: cover; transition: transform .6s; }
@@ -197,10 +198,12 @@ footer a { display: inline-block; padding-block: .25rem; }
   .menu-button { display: block; }
   .sell ol { grid-template-columns: 1fr; }
   .home { grid-template-columns: 1fr; }
-  .filter { position: static; gap: .5rem 1rem; padding-block: .75rem; }
-  .filter > div:not(.yours-field) { flex: 1 1 8rem; }
+  /* Only the size stays in view, so the plans can be watched while it moves. */
+  .tools { display: contents; }
+  .filter { gap: .5rem 1rem; margin-top: 1.5rem; padding: 0 var(--side) .75rem; }
+  .filter > div { flex: 1 1 8rem; }
   .filter select { width: 100%; }
-  .yours-field { flex-basis: 100%; }
+  .yours-field { position: sticky; top: 0; z-index: 3; max-width: none; padding: .6rem var(--side) .3rem; background: var(--paper); border-block: 1px solid var(--line); }
   .yours-field input { height: 2rem; }
   .found { display: block; min-height: 0; margin: 0; }
 }
@@ -214,7 +217,7 @@ footer a { display: inline-block; padding-block: .25rem; }
 @media print {
   @page { size: A4; margin: 10mm 12mm; }
   body { background: none; font-size: 10pt; line-height: 1.4; }
-  .top, .button, .visit, .loan, .next, .skip, .filter, .sell, .sheet-head > a, .photos button + button { display: none; }
+  .top, .button, .visit, .loan, .next, .skip, .tools, .sell, .sheet-head > a, .photos button + button { display: none; }
   .sheet { grid-template-columns: 1fr 1.3fr; padding: 0; gap: 6mm; }
   .planned { padding: 6mm 0 0; }
   .sheet h1 { font-size: 19pt; margin: 0; }
