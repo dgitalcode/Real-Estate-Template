@@ -17,6 +17,9 @@ for (const button of $$('[data-photo]')) button.addEventListener('click', () => 
   viewer.showModal();
 });
 
+/* The menu of homes: it closes when a link leads to a part of the same page */
+$('#site-menu').addEventListener('click', (event) => { if (event.target.closest('a')) event.currentTarget.hidePopover(); });
+
 /* List: filters are kept in the address, so a search can be shared */
 const filter = $('#filter');
 if (filter) {

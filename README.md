@@ -4,7 +4,7 @@ A website for an estate agency in English, French and Arabic. Every home has a f
 
 ![The first screen: a photo of a house beside its floor plan](docs/home.webp)
 
-| The list, at one scale | A home | Arabic, right to left |
+| All homes, from every page | A home | Arabic, right to left |
 |---|---|---|
 | ![](docs/list.webp) | ![](docs/plan.webp) | ![](docs/arabic.webp) |
 
@@ -12,6 +12,7 @@ A website for an estate agency in English, French and Arabic. Every home has a f
 
 - **Draws the plans.** You type the rooms in metres. Walls, doors, windows, beds and stairs are drawn for you, and the living area and number of bedrooms are counted from the same list.
 - **Compares.** Visitors enter the size of their own home and see it on every plan.
+- **A bar that stays.** Every home is one click away from every page, with its plan, price and bedrooms, and the visit button is always in reach.
 - **Filters.** Buy or rent, and bedrooms. The search stays in the address, so it can be shared.
 - **One page per home.** Photos, plan, list of rooms, monthly payment estimate, and an A4 sheet when printed.
 - **Visit requests.** Sent to WhatsApp, or to any form service that accepts a POST. Closed days are refused.

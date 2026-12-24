@@ -46,13 +46,21 @@ function tools(t, agency) {
   };
 }
 
-function shell({ t, agency, languages, path, depth, title, description, image, data, structured, main }) {
+function shell({ t, agency, homes, languages, path, depth, title, description, image, data, structured, main }) {
   const base = '../'.repeat(depth);
   const home = t.code === 'en' ? base : `${base}${t.code}/`;
   const folder = (code) => (code === 'en' ? '' : `${code}/`);
-  const nav = Object.entries(t.nav).map(([id, label]) => `<a href="${path ? home : ''}#${id}">${esc(label)}</a>`).join('');
+  const { price, count } = tools(t, agency);
+  const front = path ? home : '';
+  const plans = homes.map((h) => `
+    <a href="${home}homes/${h.id}/"${path === `homes/${h.id}/` ? ' aria-current="page"' : ''}>
+      <svg class="plan" viewBox="0 0 ${SHEET.w} ${SHEET.h}" aria-hidden="true">${sheet(h, t.dir === 'rtl')}</svg>
+      <b>${esc(t.list[h.id].name)}</b>
+      <span>${price(h)}</span>
+      <span>${esc(count(t.count.bedrooms, totals(h).bedrooms))}</span>
+    </a>`).join('');
   const switcher = Object.values(languages).map((l) =>
-    `<a href="${base}${folder(l.code)}${path}${!base && !folder(l.code) && !path ? './' : ''}" lang="${l.code}" hreflang="${l.code}"${l.code === t.code ? ' aria-current="true"' : ''}>${esc(l.label)}</a>`).join('');
+    `<a href="${base}${folder(l.code)}${path}${!base && !folder(l.code) && !path ? './' : ''}" lang="${l.code}" hreflang="${l.code}"${l.code === t.code ? ' aria-current="true"' : ''} aria-label="${esc(l.short)}, ${esc(l.label)}">${esc(l.short)}</a>`).join('');
   const address = (code) => `${agency.url}/${folder(code)}${path}`;
   return `<!doctype html>
 <html lang="${t.code}" dir="${t.dir}">
@@ -80,15 +88,21 @@ ${LANGUAGES.map((c) => `<link rel="alternate" hreflang="${c}" href="${address(c)
 <a class="skip" href="#main">${esc(t.skip)}</a>
 <header class="top">
   <a class="logo" href="${home || './'}">${esc(agency.name)}</a>
-  <nav class="wide">${nav}</nav>
+  <nav class="wide">
+    <button type="button" class="homes-button" popovertarget="site-menu">${esc(t.nav.homes)}</button>
+    <a href="${front}#sell">${esc(t.nav.sell)}</a>
+  </nav>
+  <a class="call wide" href="tel:${agency.phone.replace(/[^\d+]/g, '')}">${ltr(agency.phone)}</a>
   <nav class="languages wide" aria-label="${esc(t.languages)}">${switcher}</nav>
-  <button type="button" class="menu-button" data-open="site-menu">${esc(t.menuButton)}</button>
+  <a class="button" href="#visit">${esc(t.nav.visit)}</a>
+  <button type="button" class="menu-button" popovertarget="site-menu">${esc(t.menuButton)}</button>
 </header>
-<dialog id="site-menu" class="site-menu" aria-label="${esc(t.menuButton)}">
-  <button type="button" data-close>${esc(t.close)}</button>
-  <nav>${nav}</nav>
-  <nav class="languages" aria-label="${esc(t.languages)}">${switcher}</nav>
-</dialog>
+<div id="site-menu" class="site-menu" popover>
+  <nav class="plans" aria-label="${esc(t.nav.homes)}">${plans}
+  </nav>
+  <nav class="more"><a href="${front}#homes">${esc(t.hero.action)}</a><a class="narrow" href="${front}#sell">${esc(t.nav.sell)}</a><a class="narrow" href="tel:${agency.phone.replace(/[^\d+]/g, '')}">${ltr(agency.phone)}</a></nav>
+  <nav class="languages narrow" aria-label="${esc(t.languages)}">${switcher}</nav>
+</div>
 <main id="main">
 ${main(base, home)}
 </main>
@@ -161,7 +175,7 @@ export function indexPage(agency, homes, languages, code) {
   };
 
   return shell({
-    t, agency, languages, path: '', depth: code === 'en' ? 0 : 1, title: t.title, description: t.description, image: 'share.jpg',
+    t, agency, homes, languages, path: '', depth: code === 'en' ? 0 : 1, title: t.title, description: t.description, image: 'share.jpg',
     data: { count: t.count.homes, code, ratio: t.homes.ratio },
     structured: { '@context': 'https://schema.org', '@type': 'RealEstateAgent', name: agency.name, description: t.description, url: agency.url, image: `${agency.url}/images/share.jpg`, telephone: agency.phone, email: agency.email, address: { '@type': 'PostalAddress', streetAddress: agency.address.street, postalCode: agency.address.postalCode, addressLocality: agency.address.city, addressCountry: agency.address.country } },
     main: (base) => `
@@ -238,7 +252,7 @@ export function homePage(agency, homes, languages, code, home) {
   </section>` : '';
 
   return shell({
-    t, agency, languages, path: `homes/${home.id}/`, depth: code === 'en' ? 2 : 3,
+    t, agency, homes, languages, path: `homes/${home.id}/`, depth: code === 'en' ? 2 : 3,
     title: `${text.name}, ${text.place} | ${agency.name}`, description: text.text, image: `${home.photos[0]}-1024.webp`,
     data: { code, loan: t.loan },
     structured: {

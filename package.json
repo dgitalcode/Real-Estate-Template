@@ -1,6 +1,6 @@
 {
   "name": "real-estate-template",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "type": "module",
   "description": "Real estate website in English, French and Arabic, with floor plans drawn to scale and no dependencies",

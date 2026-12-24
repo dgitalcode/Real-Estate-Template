@@ -2,6 +2,7 @@
   "code": "fr",
   "dir": "ltr",
   "label": "Français",
+  "short": "FR",
   "locale": "fr-FR",
   "title": "Aurelia Estates, des logements à l’échelle",
   "description": "Maisons et appartements à vendre et à louer, chacun avec son plan. Tous les plans sont à la même échelle pour comparer avant de visiter.",

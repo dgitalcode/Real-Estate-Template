@@ -9,7 +9,14 @@ Copyright © 2026 D-GITALCODE
 
 ---
 
-## [2.0.0] - Unreleased
+## [2.1.0] - 2026-12-24
+
+### Added
+- The top bar stays on the screen on every page, with a visit button always in reach
+- Menu of all homes with their plans at one scale, prices and bedrooms, usable without JavaScript
+- Phone number in the bar
+
+## [2.0.0] - 2026-12-24
 
 ### Changed
 - New design built on floor plans, all drawn to one scale
