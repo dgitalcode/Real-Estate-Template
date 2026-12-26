@@ -44,6 +44,6 @@ To look at it on your computer: `python -m http.server 8080`, then open http://l
 
 ## Limits
 
-Plans are made of rectangles: a sloping wall or a round room is not possible. The payment is an estimate, not an offer. Homes are added in a file, not in an admin screen. Fonts are under the SIL Open Font License (see `fonts/`). For the rest, see [LICENSE](LICENSE).
+Plans are made of rectangles: a sloping wall or a round room is not possible. The payment is an estimate, not an offer. Homes are added in a file, not in an admin screen. Fonts are under the SIL Open Font License (see `fonts/`). The code and texts are under the [MIT License](LICENSE). The pictures are samples for the demo and are not part of it: replace them with your own.
 
 Made by [D-GITALCODE](https://www.dgitalcode.com).

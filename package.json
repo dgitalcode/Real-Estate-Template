@@ -4,6 +4,6 @@
   "private": true,
   "type": "module",
   "description": "Real estate website in English, French and Arabic, with floor plans drawn to scale and no dependencies",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "scripts": { "build": "node tools/build.mjs", "test": "node --test" }
 }

@@ -9,6 +9,11 @@ Copyright © 2026 D-GITALCODE
 
 ---
 
+## [Unreleased]
+
+### Changed
+- The code and texts are now under the MIT License alone. The sample pictures and the fonts are not part of it
+
 ## [2.1.0] - 2026-12-24
 
 ### Added
